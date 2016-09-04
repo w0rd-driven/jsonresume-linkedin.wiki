@@ -1,5 +1,3 @@
-## Gathering LinkedIn data via the developer console
-
 `data.json`
 
 1. Go to [https://developer.linkedin.com/rest-console](https://developer.linkedin.com/rest-console) in a web browser 

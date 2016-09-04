@@ -1,5 +1,3 @@
-## Logical mapping of JSON Resume fields to LinkedIn counterparts
-
 * name -> formattedName
 * label -> headline?
 * picture -> pictureUrl (save locally first?)

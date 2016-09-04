@@ -1,5 +1,3 @@
-## Skills category mapping
-
 `categories.json`
 
 Array of objects grouping LinkedIn skills into broad logical categories. For instance, the `Web Development` category 
