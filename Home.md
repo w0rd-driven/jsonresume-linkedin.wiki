@@ -9,6 +9,7 @@ jsonresume-linkedin is an opinionated import tool for converting LinkedIn API da
 [Gathering LinkedIn data via the developer console](linkedin-data)  
 [Skills category mapping](category-mapping)  
 [Commands](commands)  
+[Migrating to v2](migrating-to-v2)  
 
 #### Design 
 
