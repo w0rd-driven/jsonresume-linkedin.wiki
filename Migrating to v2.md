@@ -17,14 +17,14 @@ Highlights:
 * The steps for [gathering LinkedIn data via the developer console](linkedin-data) are identical to v1 with the only 
 difference being the data now lives in `data.json`. 
 
-#### Migrating `data.js` to `data.json`
+### Migrating `data.js` to `data.json`
 
 1. Open `data.js` in your favorite text editor. 
 2. Copy the `{};` section from `var linkedIn = {};` (this should be a more complex JSON object). 
 3. Create/open `data.json` in your favorite text editor in the current directory. 
 4. Paste the contents of step #2 into `data.json`.
 
-#### Migrating `config.js` categories to `categories.json`
+### Migrating `config.js` categories to `categories.json`
 
 1. Open `config.js` in your favorite text editor. 
 2. Copy the `[]` section from `var categories = [...` (this should be an array of objects, not a singular JSON object 
